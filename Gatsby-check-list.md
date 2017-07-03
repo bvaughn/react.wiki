@@ -6,6 +6,8 @@ This is a list of work remaining for the React/Gatsby site:
 - [ ] Side-nav component
   - [ ] Make into re-usable component
   - [ ] Fix style bugs (eg it currently flows on top of the footer)
+  - [ ] Support nesting
+  - [ ] Make nested link change as you scroll down the page (to stay in sync with anchor)
 - [x] Prism syntax highlighting (including highlighted lines)
 - [ ] Make "next" and "previous" article links work?
 - [ ] Get "search" functionality working
