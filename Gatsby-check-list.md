@@ -9,6 +9,7 @@ This is a list of work remaining for the React/Gatsby site:
   - [ ] Fix style bugs (eg it currently flows on top of the footer)
   - [ ] Support nesting
   - [ ] Make nested link change as you scroll down the page (to stay in sync with anchor)
+- [ ] Index page should also read from markdown (`docs/index.md`) in order to support localization
 - [x] Prism syntax highlighting (including highlighted lines)
 - [ ] Make "next" and "previous" article links work
 - [ ] Get "search" functionality working
