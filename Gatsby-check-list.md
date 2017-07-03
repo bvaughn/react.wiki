@@ -6,7 +6,8 @@ This is a list of work remaining for the React/Gatsby site:
 - [ ] Side-nav component
   - [ ] Make into re-usable component
   - [ ] Fix style bugs (eg it currently flows on top of the footer)
-- [ ] Prism syntax highlighting (including highlighted lines)
+- [x] Prism syntax highlighting (including highlighted lines)
+- [ ] Make "next" and "previous" article links work?
 - [ ] Get "search" functionality working
 - [ ] Add tab component for Home page
 - [ ] Coordinate with docs translation efforts (reach out to Erik Natagawa?)
