@@ -4,11 +4,12 @@ This is a list of work remaining for the React/Gatsby site:
   - [ ] Read data from `../docs/_posts`, `../docs/contributing`, `../docs/tutorial`, `../docs/warnings`
   - [ ] Embed images from `../docs/imgs`
 - [ ] Side-nav component
-  - [ ] Make into re-usable component
-  - [ ] List section links (see [Gatsby](https://github.com/gatsbyjs/gatsby/blob/1.0/www/src/pages/docs/doc-links.yaml) for inspiration)
-  - [ ] Fix style bugs (eg it currently flows on top of the footer)
+  - [x] Make into re-usable component
+  - [x] List section links (see [Gatsby](https://github.com/gatsbyjs/gatsby/blob/1.0/www/src/pages/docs/doc-links.yaml) for inspiration)
+  - [x] Fix style bugs (eg it currently flows on top of the footer)
   - [ ] Support nesting
   - [ ] Make nested link change as you scroll down the page (to stay in sync with anchor)
+  - [ ] Parameterize YML section list based on docs folder/section
 - [ ] Index page should also read from markdown (`docs/index.md`) in order to support localization
 - [x] Prism syntax highlighting (including highlighted lines)
 - [ ] Make "next" and "previous" article links work
