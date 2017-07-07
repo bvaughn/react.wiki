@@ -1,5 +1,13 @@
-This is a list of work remaining for the React/Gatsby site:
+The Gatsby site can be run locally by checking out the [`gatsby` branch](https://github.com/bvaughn/react/tree/gatsby) and running the following commands:
 
+```sh
+$ cd www
+$ yarn install
+$ yarn run dev
+$ open http://localhost:8000
+```
+
+This tracks the remaining work to be done:
 - [ ] **Blog section**
   - [ ] Blog template should show (linked) author and date
   - [ ] Default `/blog.html` route should show most recent blog post
