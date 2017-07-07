@@ -14,7 +14,7 @@ This tracks the remaining work to be done:
   - [ ] Blog sidebar should show 10 most recent blog posts, sorted by date
   - [ ] `blog/all.html` page should list all blog posts, sorted by date
 - [ ] **Sidebar component**
-  - [ ] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
+  - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
   - [ ] Active link should update as you scroll (to stay in sync with anchor)
   - [ ] Support smaller screen sizes
 - [ ] **Live code editor**
