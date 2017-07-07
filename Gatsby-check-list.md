@@ -42,6 +42,6 @@ This tracks the remaining work to be done:
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
 - [ ] **Post-deploy checklist (once Jekyll is gone)**
-  - [ ] Clean-up home page content (especially live code examples); this is currently very hacky
+  - [ ] Clean-up hacky home page content (especially live code examples)
   - [ ] Delete all of the old Jekyll-specific code
   - [ ] Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
