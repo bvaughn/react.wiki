@@ -1,23 +1,36 @@
 This is a list of work remaining for the React/Gatsby site:
 
-- [x] Setup Gatsby 1.0 beta in 'www' directory
-  - [ ] Read data from `../docs/_posts`, `../docs/contributing`, `../docs/tutorial`, `../docs/warnings`
-  - [ ] Embed images from `../docs/imgs`
-- [ ] Side-nav component
-  - [x] Make into re-usable component
-  - [x] List section links (see [Gatsby](https://github.com/gatsbyjs/gatsby/blob/1.0/www/src/pages/docs/doc-links.yaml) for inspiration)
-  - [x] Fix style bugs (eg it currently flows on top of the footer)
-  - [ ] Support nesting
-  - [ ] Make nested link change as you scroll down the page (to stay in sync with anchor)
-  - [ ] Parameterize YML section list based on docs folder/section
-- [ ] Index page should also read from markdown (`docs/index.md`) in order to support localization
-- [x] Prism syntax highlighting (including highlighted lines)
-- [ ] Make "next" and "previous" article links work
-- [ ] Get "search" functionality working
-- [ ] Add tab component for Home page
-- [ ] Coordinate with docs translation efforts (reach out to Erik Natagawa?)
-- [ ] Setup Netlify for building docs site (like github.com/gatsbyjs/gatsby does)
-- [ ] Consider using css-modules instead of global BEM styles
-- [ ] Preserve redirect-from functionality of existing site (Dan mentioned this)
-- [ ] Add a styled 404 page
-- [ ] Follow up with @kyleamathews about remark plugin bug that currently fails on "empty" markdown files in `docs/community`
+- [ ] Blog section
+  - [ ] Blog template should show (linked) author and date
+  - [ ] Default `/blog.html` route should show most recent blog post
+  - [ ] Blog sidebar should show 10 most recent blog posts, sorted by date
+  - [ ] `blog/all.html` page should list all blog posts, sorted by date
+- [ ] Sidebar component
+  - [ ] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
+  - [ ] Active link should update as you scroll (to stay in sync with anchor)
+  - [ ] Support smaller screen sizes
+- [ ] Live code editor
+  - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
+- [ ] Code highlighting (Prism)
+  - [ ] Line highlights should extend fully left-to-right (outside of padding)
+  - [ ] Don't break horizontal scroll for header (as is done on the current site)
+  - [ ] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
+- [ ] Search
+  - [ ] Consider replacing Algolia (server-side search) with pre-built Lunr index and custom Gatsby plug-in
+- [ ] Localization
+  - [ ] Add localization toggle to header
+  - [ ] Pull localized files from relative directories, falling back to English if localized version doesn't exist
+- [ ] Misc
+  - [ ] Verify that current approach for "next" and "previous" article links works in all cases
+  - [ ] Remove version toggle from header; this feature isn't feasible
+  - [ ] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
+  - [ ] Add a styled 404 page
+  - [ ] Audit code for hard-coded color values and move to `_variables.scss`
+  - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
+- [ ] Pre-deploy checklist (before initial launch)
+  - [ ] Make sure images (from `../docs/imgs`) are embedded properly
+  - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs
+  - [ ] Coordinate with docs translators (via Erik Natagawa)
+  - [ ] Spot-check all current URLs are working in new site as well (including redirects)
+- [ ] Post-deploy checklist (once Jekyll is gone)
+  - [ ] Clean-up home page content (especially live code examples); this is currently very hacky
