@@ -37,6 +37,7 @@ This tracks the remaining work to be done:
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
 - [ ] **Pre-deploy checklist (before initial launch)**
   - [ ] Make sure images (from `../docs/imgs`) are embedded properly
+  - [ ] Basic browser compatibility test
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs
   - [ ] Coordinate with docs translators (via Erik Natagawa)
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
