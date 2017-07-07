@@ -17,6 +17,7 @@ This tracks the remaining work to be done:
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
   - [ ] Active link should update as you scroll (to stay in sync with anchor)
   - [ ] Support smaller screen sizes
+  - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas
 - [ ] **Live code editor**
   - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
 - [ ] **Code highlighting (Prism)**
