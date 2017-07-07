@@ -1,38 +1,38 @@
 This is a list of work remaining for the React/Gatsby site:
 
-- [ ] Blog section
+- [ ] **Blog section**
   - [ ] Blog template should show (linked) author and date
   - [ ] Default `/blog.html` route should show most recent blog post
   - [ ] Blog sidebar should show 10 most recent blog posts, sorted by date
   - [ ] `blog/all.html` page should list all blog posts, sorted by date
-- [ ] Sidebar component
+- [ ] **Sidebar component**
   - [ ] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
   - [ ] Active link should update as you scroll (to stay in sync with anchor)
   - [ ] Support smaller screen sizes
-- [ ] Live code editor
+- [ ] **Live code editor**
   - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
-- [ ] Code highlighting (Prism)
+- [ ] **Code highlighting (Prism)**
   - [ ] Line highlights should extend fully left-to-right (outside of padding)
   - [ ] Don't break horizontal scroll for header (as is done on the current site)
   - [ ] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
-- [ ] Search
+- [ ] **Search**
   - [ ] Consider replacing Algolia (server-side search) with pre-built Lunr index and custom Gatsby plug-in
-- [ ] Localization
+- [ ] **Localization**
   - [ ] Add localization toggle to header
   - [ ] Pull localized files from relative directories, falling back to English if localized version doesn't exist
-- [ ] Misc
+- [ ] **Misc**
   - [ ] Verify that current approach for "next" and "previous" article links works in all cases
   - [ ] Remove version toggle from header; this feature isn't feasible
   - [ ] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
   - [ ] Add a styled 404 page
   - [ ] Audit code for hard-coded color values and move to `_variables.scss`
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
-- [ ] Pre-deploy checklist (before initial launch)
+- [ ] **Pre-deploy checklist (before initial launch)**
   - [ ] Make sure images (from `../docs/imgs`) are embedded properly
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs
   - [ ] Coordinate with docs translators (via Erik Natagawa)
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
-- [ ] Post-deploy checklist (once Jekyll is gone)
+- [ ] **Post-deploy checklist (once Jekyll is gone)**
   - [ ] Clean-up home page content (especially live code examples); this is currently very hacky
   - [ ] Delete all of the old Jekyll-specific code
   - [ ] Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
