@@ -26,6 +26,7 @@ This tracks the remaining work to be done:
 - [ ] **Search**
   - [ ] Consider replacing Algolia (server-side search) with pre-built Lunr index and custom Gatsby plug-in
 - [ ] **Localization**
+  - [x] Coordinate with docs translators (via Erik Natagawa)
   - [ ] Add localization toggle to header
   - [ ] Pull localized files from relative directories, falling back to English if localized version doesn't exist
 - [ ] **Misc**
@@ -39,7 +40,6 @@ This tracks the remaining work to be done:
   - [ ] Make sure images (from `../docs/imgs`) are embedded properly
   - [ ] Basic browser compatibility test
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs
-  - [ ] Coordinate with docs translators (via Erik Natagawa)
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
 - [ ] **Post-deploy checklist (once Jekyll is gone)**
   - [ ] Clean-up home page content (especially live code examples); this is currently very hacky
