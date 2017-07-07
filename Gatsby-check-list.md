@@ -24,6 +24,7 @@ This tracks the remaining work to be done:
   - [ ] Line highlights should extend fully left-to-right (outside of padding)
   - [ ] Don't break horizontal scroll for header (as is done on the current site)
   - [ ] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
+  - [ ] Short-term solution: Remove the `:before` "Code" header and just add that header into the live-editor.
 - [ ] **Search**
   - [ ] Consider replacing Algolia (server-side search) with pre-built Lunr index and custom Gatsby plug-in
 - [ ] **Localization**
