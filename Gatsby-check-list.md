@@ -27,7 +27,8 @@ This tracks the remaining work to be done:
   - [ ] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
   - [ ] Short-term solution: Remove the `:before` "Code" header and just add that header into the live-editor.
 - [ ] **Search**
-  - [ ] Consider replacing Algolia (server-side search) with pre-built Lunr index and custom Gatsby plug-in
+  - [x] Basic Algolia integration
+  - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
 - [ ] **Localization**
   - [x] Coordinate with docs translators (via Erik Natagawa)
   - [ ] Add localization toggle to header
