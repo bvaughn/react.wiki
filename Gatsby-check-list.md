@@ -10,10 +10,10 @@ $ open http://localhost:8000
 This tracks the remaining work to be done:
 - [ ] **Blog section**
   - [x] Blog template should show (linked) author and date
-    - [ ] Follow up with Kyle about cold-start bug here
-  - [ ] Default `/blog.html` route should show most recent blog post
+    - [x] Follow up with Kyle about cold-start bug here
+  - [x] Default `/blog.html` route should show most recent blog post
   - [ ] Blog sidebar should show 10 most recent blog posts, sorted by date
-  - [ ] `blog/all.html` page should list all blog posts, sorted by date
+  - [x] `blog/all.html` page should list all blog posts, sorted by date
 - [ ] **Sidebar component**
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
   - [ ] Active link should update as you scroll (to stay in sync with anchor)
