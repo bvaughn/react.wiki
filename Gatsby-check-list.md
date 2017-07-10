@@ -15,6 +15,7 @@ This tracks the remaining work to be done:
   - [x] `blog/all.html` page should list all blog posts, sorted by date
 - [ ] **Sidebar component**
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
+  - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode)
   - [ ] Active link should update as you scroll (to stay in sync with anchor)
   - [ ] Support smaller screen sizes
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas
