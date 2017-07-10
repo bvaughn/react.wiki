@@ -10,7 +10,6 @@ $ open http://localhost:8000
 This tracks the remaining work to be done:
 - [ ] **Blog section**
   - [x] Blog template should show (linked) author and date
-    - [x] Follow up with Kyle about cold-start bug here
   - [x] Default `/blog.html` route should show most recent blog post
   - [ ] Blog sidebar should show 10 most recent blog posts, sorted by date
   - [x] `blog/all.html` page should list all blog posts, sorted by date
