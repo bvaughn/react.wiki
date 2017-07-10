@@ -34,6 +34,8 @@ This tracks the remaining work to be done:
   - [ ] Add localization toggle to header
   - [ ] Pull localized files from relative directories, falling back to English if localized version doesn't exist
 - [ ] **Misc**
+  - [ ] Add page favicon
+  - [ ] Make sure helmet title and metadata is working correctly
   - [ ] Verify that current approach for "next" and "previous" article links works in all cases
   - [ ] Remove version toggle from header; this feature isn't feasible
   - [ ] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
