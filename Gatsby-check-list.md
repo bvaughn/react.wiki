@@ -23,7 +23,8 @@ This tracks the remaining work to be done:
 - [ ] **Live code editor**
   - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
 - [ ] **Code highlighting (Prism)**
-  - [ ] Line highlights should extend fully left-to-right (outside of padding)
+  - [ ] Line highlights disappear when page is reloaded (eg `/docs/state-and-lifecycle.html`)
+  - [x] Line highlights should extend fully left-to-right (outside of padding)
   - [x] Don't break horizontal scroll for header (as is done on the current site)
   - [x] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
   - [x] Short-term solution: Remove the `:before` "Code" header and just add that header into the live-editor.
