@@ -15,11 +15,11 @@ This tracks the remaining work to be done:
   - [x] `blog/all.html` page should list all blog posts, sorted by date
   - [x] `pages/blog.html.js` should be a redirect to the latest post in template(https://github.com/gatsbyjs/gatsby/pull/1394))
 - [ ] **Code highlighting (Prism)**
-  - [ ] Line highlights disappear when page is reloaded (eg `/docs/state-and-lifecycle.html`)
   - [x] Line highlights should extend fully left-to-right (outside of padding)
   - [x] Don't break horizontal scroll for header (as is done on the current site)
   - [x] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
   - [x] Short-term solution: Remove the `:before` "Code" header and just add that header into the live-editor.
+  - [ ] Line highlights disappear when page is reloaded (eg `/docs/state-and-lifecycle.html`)
 - [ ] **Live code editor**
   - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
 - [ ] **Sidebar component**
