@@ -8,12 +8,12 @@ $ open http://localhost:8000
 ```
 
 This tracks the remaining work to be done:
-- [ ] **Blog section**
+- [x] **Blog section**
   - [x] Blog template should show (linked) author and date
   - [x] Default `/blog.html` route should show most recent blog post
   - [x] Blog sidebar should show 10 most recent blog posts, sorted by date
   - [x] `blog/all.html` page should list all blog posts, sorted by date
-  - [ ] `pages/blog.html.js` should be a redirect to the latest post in template (see [gatsbyjs/gatsby/pull/1394](https://github.com/gatsbyjs/gatsby/pull/1394))
+  - [x] `pages/blog.html.js` should be a redirect to the latest post in template(https://github.com/gatsbyjs/gatsby/pull/1394))
 - [ ] **Sidebar component**
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
   - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode)
@@ -43,6 +43,7 @@ This tracks the remaining work to be done:
   - [ ] Add a styled 404 page
   - [ ] Audit code for hard-coded color values and move to `_variables.scss`
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
+  - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`)
 - [ ] **Pre-deploy checklist (before initial launch)**
   - [ ] Make sure images (from `../docs/imgs`) are embedded properly
   - [ ] Basic browser compatibility test
