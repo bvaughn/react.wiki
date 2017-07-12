@@ -14,20 +14,20 @@ This tracks the remaining work to be done:
   - [x] Blog sidebar should show 10 most recent blog posts, sorted by date
   - [x] `blog/all.html` page should list all blog posts, sorted by date
   - [x] `pages/blog.html.js` should be a redirect to the latest post in template(https://github.com/gatsbyjs/gatsby/pull/1394))
-- [ ] **Sidebar component**
-  - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
-  - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode)
-  - [ ] Active link should update as you scroll (to stay in sync with anchor)
-  - [ ] Support smaller screen sizes
-  - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas
-- [ ] **Live code editor**
-  - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
 - [ ] **Code highlighting (Prism)**
   - [ ] Line highlights disappear when page is reloaded (eg `/docs/state-and-lifecycle.html`)
   - [x] Line highlights should extend fully left-to-right (outside of padding)
   - [x] Don't break horizontal scroll for header (as is done on the current site)
   - [x] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
   - [x] Short-term solution: Remove the `:before` "Code" header and just add that header into the live-editor.
+- [ ] **Live code editor**
+  - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
+- [ ] **Sidebar component**
+  - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
+  - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode)
+  - [ ] Active link should update as you scroll (to stay in sync with anchor)
+  - [ ] Support smaller screen sizes
+  - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas
 - [ ] **Search**
   - [x] Basic Algolia integration
   - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
