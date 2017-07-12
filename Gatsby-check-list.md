@@ -13,7 +13,6 @@ This tracks the remaining work to be done:
   - [x] Default `/blog.html` route should show most recent blog post
   - [x] Blog sidebar should show 10 most recent blog posts, sorted by date
   - [x] `blog/all.html` page should list all blog posts, sorted by date
-  - [ ] Clean up how blog sections inject
   - [ ] `pages/blog.html.js` should be a redirect to the latest post in template (see [gatsbyjs/gatsby/pull/1394](https://github.com/gatsbyjs/gatsby/pull/1394))
 - [ ] **Sidebar component**
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
