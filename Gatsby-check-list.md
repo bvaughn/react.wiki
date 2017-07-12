@@ -24,9 +24,9 @@ This tracks the remaining work to be done:
   - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
 - [ ] **Code highlighting (Prism)**
   - [ ] Line highlights should extend fully left-to-right (outside of padding)
-  - [ ] Don't break horizontal scroll for header (as is done on the current site)
-  - [ ] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
-  - [ ] Short-term solution: Remove the `:before` "Code" header and just add that header into the live-editor.
+  - [x] Don't break horizontal scroll for header (as is done on the current site)
+  - [x] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
+  - [x] Short-term solution: Remove the `:before` "Code" header and just add that header into the live-editor.
 - [ ] **Search**
   - [x] Basic Algolia integration
   - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
