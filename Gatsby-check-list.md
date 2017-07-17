@@ -47,6 +47,7 @@ This tracks the remaining work to be done:
   - [ ] Basic browser compatibility test
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
+  - [ ] Accessibility audit. (Flarnie will reach out to someone internally about this.)
 - [ ] **Post-deploy checklist (once Jekyll is gone)**
   - [ ] Clean-up hacky home page content (especially live code examples)
   - [ ] Delete all of the old Jekyll-specific code
