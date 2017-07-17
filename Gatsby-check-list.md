@@ -34,7 +34,8 @@ This tracks the remaining work to be done:
 - [ ] **Localization**
   - [x] Coordinate with docs translators (via Erik Natagawa)
   - [ ] Add localization toggle to header
-  - [ ] Pull localized files from relative directories, falling back to English if localized version doesn't exist
+  - [ ] Integrate with Crowdin (crowdin.com/project/react) to download localized content
+  - [ ] Generate localized URLs using said content
 - [ ] **Misc**
   - [ ] Add page favicon
   - [ ] Make sure helmet title and metadata is working correctly
