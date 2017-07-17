@@ -14,7 +14,7 @@ This tracks the remaining work to be done:
   - [x] Blog sidebar should show 10 most recent blog posts, sorted by date
   - [x] `blog/all.html` page should list all blog posts, sorted by date
   - [x] `pages/blog.html.js` should be a redirect to the latest post in template(https://github.com/gatsbyjs/gatsby/pull/1394))
-- [ ] **Code highlighting (Prism)**
+- [x] **Code highlighting (Prism)**
   - [x] Line highlights should extend fully left-to-right (outside of padding)
   - [x] Don't break horizontal scroll for header (as is done on the current site)
   - [x] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
