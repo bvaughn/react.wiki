@@ -25,10 +25,10 @@ This tracks the remaining work to be done:
   - [x] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
 - [ ] **Sidebar component**
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
-  - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode)
-  - [ ] Active link should update as you scroll (to stay in sync with anchor)
-  - [ ] Support smaller screen sizes
-  - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas
+  - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
+  - [ ] Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
+  - [ ] Support smaller screen sizes. (Joe hasn't given us a mock for this yet but the current `Sidebar` fails entirely at small screen size.)
+  - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
 - [ ] **Search**
   - [x] Basic Algolia integration
   - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
