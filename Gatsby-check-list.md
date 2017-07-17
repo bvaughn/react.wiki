@@ -19,7 +19,7 @@ This tracks the remaining work to be done:
   - [x] Don't break horizontal scroll for header (as is done on the current site)
   - [x] Maybe change the current CSS `:before` approach by plugin-generating different Prism HTML?
   - [x] Short-term solution: Remove the `:before` "Code" header and just add that header into the live-editor.
-  - [ ] Line highlights disappear when page is reloaded (eg `/docs/state-and-lifecycle.html`) ([1486](https://github.com/gatsbyjs/gatsby/issues/1486), [22](https://github.com/FormidableLabs/react-live/issues/22))
+  - [x] Line highlights disappear when page is reloaded (eg `/docs/state-and-lifecycle.html`) ([1486](https://github.com/gatsbyjs/gatsby/issues/1486), [22](https://github.com/FormidableLabs/react-live/issues/22))
 - [ ] **Live code editor**
   - [ ] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
 - [ ] **Sidebar component**
