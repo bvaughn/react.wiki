@@ -7,6 +7,7 @@ $ yarn run dev
 $ open http://localhost:8000
 ```
 
+# Version 1.0
 This tracks the remaining work to be done:
 - [x] **Blog section**
   - [x] Blog template should show (linked) author and date
@@ -31,11 +32,6 @@ This tracks the remaining work to be done:
 - [ ] **Search**
   - [x] Basic Algolia integration
   - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
-- [ ] **Localization**
-  - [x] Coordinate with docs translators (via Erik Natagawa)
-  - [ ] Add localization toggle to header
-  - [ ] Integrate with Crowdin (crowdin.com/project/react) to download localized content
-  - [ ] Generate localized URLs using said content
 - [ ] **Misc**
   - [ ] Add page favicon
   - [ ] Make sure helmet title and metadata is working correctly
@@ -56,7 +52,16 @@ This tracks the remaining work to be done:
   - [ ] Delete all of the old Jekyll-specific code
   - [ ] Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
 
-# Notes from localization discussion with Eric Nakagawa
+# Version 1.1
+
+- [ ] **Localization**
+  - [x] Coordinate with docs translators (via Erik Natagawa)
+  - [ ] Agree on localization folder structure (eg markdown, YAML files, etc)
+  - [ ] Add localization toggle to header
+  - [ ] Integrate with Crowdin (crowdin.com/project/react) to download localized content
+  - [ ] Generate localized URLs using said content
+
+## Notes from localization discussion with Eric Nakagawa
 
 Plan on using the following APIs:
 * [Crowdin](https://crowdin.com/project/react) for translation
