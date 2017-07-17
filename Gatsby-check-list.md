@@ -48,7 +48,7 @@ This tracks the remaining work to be done:
 - [ ] **Pre-deploy checklist (before initial launch)**
   - [ ] Make sure images (from `../docs/imgs`) are embedded properly
   - [ ] Basic browser compatibility test
-  - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs
+  - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
 - [ ] **Post-deploy checklist (once Jekyll is gone)**
   - [ ] Clean-up hacky home page content (especially live code examples)
