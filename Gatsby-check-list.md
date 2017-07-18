@@ -23,11 +23,11 @@ This tracks the remaining work to be done:
   - [x] Line highlights disappear when page is reloaded (eg `/docs/state-and-lifecycle.html`) ([1486](https://github.com/gatsbyjs/gatsby/issues/1486), [22](https://github.com/FormidableLabs/react-live/issues/22))
 - [x] **Live code editor**
   - [x] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
-- [ ] **Sidebar component**
+- [ ] **Sidebar component** (Flarnie owns this)
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
   - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
   - [ ] Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
-  - [ ] Support smaller screen sizes. (Joe hasn't given us a mock for this yet but the current `Sidebar` fails entirely at small screen size.)
+  - [ ] Support smaller screen sizes. (Joe is working on a mockup for this)
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
 - [ ] **Search**
   - [x] Basic Algolia integration
