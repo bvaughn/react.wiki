@@ -37,7 +37,7 @@ This tracks the remaining work to be done:
   - [ ] Properly handle tabbed content on `/docs/installation.html`
   - [ ] Make sure helmet title and metadata is working correctly
   - [ ] Verify that current approach for "next" and "previous" article links works in all cases
-  - [ ] Remove version toggle from header; this feature isn't feasible
+  - [x] Display current React version in header and link to releases page.
   - [ ] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
   - [ ] Add a styled 404 page
   - [ ] Audit code for hard-coded color values and move to `_variables.scss`
