@@ -33,7 +33,7 @@ This tracks the remaining work to be done:
   - [x] Basic Algolia integration
   - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
 - [ ] **Misc**
-  - [ ] Add page favicon
+  - [x] Add page favicon
   - [ ] Properly handle tabbed content on `/docs/installation.html`
   - [ ] Make sure helmet title and metadata is working correctly
   - [ ] Verify that current approach for "next" and "previous" article links works in all cases
