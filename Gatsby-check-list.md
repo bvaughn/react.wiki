@@ -39,7 +39,7 @@ This tracks the remaining work to be done:
   - [ ] Verify that current approach for "next" and "previous" article links works in all cases
   - [x] Display current React version in header and link to releases page.
   - [ ] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
-  - [ ] Add a styled 404 page
+  - [x] Add a styled 404 page
   - [ ] Audit code for hard-coded color values and move to `_variables.scss`
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
   - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`)
