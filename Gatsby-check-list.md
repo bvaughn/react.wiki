@@ -50,7 +50,9 @@ This tracks the remaining work to be done:
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
   - [ ] Accessibility audit. (Flarnie will reach out to someone internally about this.)
 - [ ] **Post-deploy checklist (once Jekyll is gone)**
+  - [ ] Make sure 404 redirects work
   - [ ] Clean-up hacky home page content (especially live code examples)
+  - [ ] Clean-up `installation.md` hard-coded HTML+CSS
   - [ ] Delete all of the old Jekyll-specific code
   - [ ] Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
 
