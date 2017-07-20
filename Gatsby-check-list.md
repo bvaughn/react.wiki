@@ -29,11 +29,16 @@ This tracks the remaining work to be done:
   - [ ] Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
   - [ ] Support smaller screen sizes. (Joe is working on a mockup for this)
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
+- [ ] **Glamor**  
+  - [ ] Fix `content: url(...)` styles on pages like `/community/support.html` (see [Glamor issue #295](https://github.com/threepointone/glamor/issues/295))
+  - [ ] Re-add styles for nested elements on blog pages
+  - [ ] Fixed home page styles/layout
 - [ ] **Search**
   - [x] Basic Algolia integration
   - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
 - [ ] **Misc**
   - [x] Add page favicon
+  - [ ] Date and author metadata for blog posts is no longer present; check Gatsby node startup?
   - [ ] Properly handle tabbed content on `/docs/installation.html`
   - [ ] Make sure helmet title and metadata is working correctly
   - [ ] Verify that current approach for "next" and "previous" article links works in all cases
@@ -42,9 +47,8 @@ This tracks the remaining work to be done:
   - [x] Add a styled 404 page
   - [ ] Audit code for hard-coded color values and move to `_variables.scss`
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
-  - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`)
+  - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`)
 - [ ] **Pre-deploy checklist (before initial launch)**
-  - [ ] Make sure images (from `../docs/imgs`) are embedded properly
   - [ ] Basic browser compatibility test
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
