@@ -30,7 +30,7 @@ This tracks the remaining work to be done:
   - [ ] Support smaller screen sizes. (Joe is working on a mockup for this)
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
 - [ ] **Glamor**  
-  - [ ] Fix `content: url(...)` styles on pages like `/community/support.html` (see [Glamor issue #295](https://github.com/threepointone/glamor/issues/295))
+  - [x] Fix `content: url(...)` styles on pages like `/community/support.html` (see [Glamor issue #295](https://github.com/threepointone/glamor/issues/295))
   - [ ] Re-add styles for nested elements on blog pages
   - [ ] Fixed home page styles/layout
 - [ ] **Search**
