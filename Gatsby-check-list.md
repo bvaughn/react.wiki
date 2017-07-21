@@ -46,6 +46,8 @@ This tracks the remaining work to be done:
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
   - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`)
   - [ ] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
+  - [ ] Fixed all lint errors in `www` and make sure `yarn lint` checks the website directory.
+  - [ ] Make sure `yarn flow` checks the website directory and has no errors.
 - [ ] **Pre-deploy checklist (before initial launch)**
   - [ ] Basic browser compatibility test
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
