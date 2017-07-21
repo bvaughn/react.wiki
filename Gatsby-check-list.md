@@ -33,9 +33,6 @@ This tracks the remaining work to be done:
   - [x] Fix `content: url(...)` styles on pages like `/community/support.html` (see [Glamor issue #295](https://github.com/threepointone/glamor/issues/295))
   - [ ] Re-add styles for nested elements on blog pages
   - [ ] Fixed home page styles/layout
-- [ ] **Search**
-  - [x] Basic Algolia integration
-  - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
 - [ ] **Misc**
   - [x] Add page favicon
   - [ ] Add error message handling page `/docs/error-decoder.html?invariant=109&args[]=Foo` (see [here](https://facebook.github.io/react/blog/2016/07/11/introducing-reacts-error-code-system.html))
@@ -69,6 +66,10 @@ This tracks the remaining work to be done:
   - [ ] Add localization toggle to header
   - [ ] Integrate with Crowdin (crowdin.com/project/react) to download localized content
   - [ ] Generate localized URLs using said content
+- [ ] **Search**
+  - [x] Basic Algolia integration
+  - [ ] Support offline; replace Algolia with pre-built Lunr (or js-search) index and custom Gatsby plug-in
+  - [ ] Filter search based on current locale
 
 ## Notes from localization discussion with Eric Nakagawa
 
