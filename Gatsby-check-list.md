@@ -38,14 +38,13 @@ This tracks the remaining work to be done:
   - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
 - [ ] **Misc**
   - [x] Add page favicon
-  - [ ] Date and author metadata for blog posts is no longer present; check Gatsby node startup?
   - [ ] Properly handle tabbed content on `/docs/installation.html`
   - [ ] Make sure helmet title and metadata is working correctly
   - [ ] Verify that current approach for "next" and "previous" article links works in all cases
   - [x] Display current React version in header and link to releases page.
-  - [ ] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
+  - [x] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
   - [x] Add a styled 404 page
-  - [ ] Audit code for hard-coded color values and move to `_variables.scss`
+  - [ ] Decide what to do about hard-coded colors in `prism.css` and `algolia.css` (assuming Algolia is still around)
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
   - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`)
   - [ ] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
