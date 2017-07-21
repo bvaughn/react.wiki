@@ -38,6 +38,7 @@ This tracks the remaining work to be done:
   - [ ] Replace Algolia with pre-built Lunr index and custom Gatsby plug-in for offline search
 - [ ] **Misc**
   - [x] Add page favicon
+  - [ ] Add error message handling page `/docs/error-decoder.html?invariant=109&args[]=Foo` (see [here](https://facebook.github.io/react/blog/2016/07/11/introducing-reacts-error-code-system.html))
   - [ ] Properly handle tabbed content on `/docs/installation.html`
   - [ ] Make sure helmet title and metadata is working correctly
   - [ ] Verify that current approach for "next" and "previous" article links works in all cases
