@@ -23,16 +23,16 @@ This tracks the remaining work to be done:
   - [x] Line highlights disappear when page is reloaded (eg `/docs/state-and-lifecycle.html`) ([1486](https://github.com/gatsbyjs/gatsby/issues/1486), [22](https://github.com/FormidableLabs/react-live/issues/22))
 - [x] **Live code editor**
   - [x] Find a better solution for global variables (eg `React`, `ReactDOM`, and `Remarkable`)
+- [x] **Glamor**  
+  - [x] Fix `content: url(...)` styles on pages like `/community/support.html` (see [Glamor issue #295](https://github.com/threepointone/glamor/issues/295))
+  - [x] Re-add styles for nested elements on blog pages
+  - [x] Fixed home page styles/layout
 - [ ] **Sidebar component** (Flarnie owns this)
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
   - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
   - [ ] Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
   - [ ] Support smaller screen sizes. (Joe is working on a mockup for this)
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
-- [ ] **Glamor**  
-  - [x] Fix `content: url(...)` styles on pages like `/community/support.html` (see [Glamor issue #295](https://github.com/threepointone/glamor/issues/295))
-  - [ ] Re-add styles for nested elements on blog pages
-  - [ ] Fixed home page styles/layout
 - [ ] **Misc**
   - [x] Add page favicon
   - [ ] Add error message handling page `/docs/error-decoder.html?invariant=109&args[]=Foo` (see [here](https://facebook.github.io/react/blog/2016/07/11/introducing-reacts-error-code-system.html))
