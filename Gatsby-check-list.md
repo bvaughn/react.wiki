@@ -43,7 +43,7 @@ This tracks the remaining work to be done:
   - [x] Display current React version in header and link to releases page.
   - [x] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
   - [x] Add a styled 404 page
-  - [ ] Decide what to do about hard-coded colors in `prism.css` and `algolia.css` (assuming Algolia is still around)
+  - [ ] Decide what to do about hard-coded colors in `algolia.css` (assuming Algolia is still around)
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
   - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`)
   - [ ] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
