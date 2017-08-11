@@ -67,7 +67,7 @@ This tracks the remaining work to be done:
 
 - [ ] **Localization**
   - [x] Coordinate with docs translators (via Erik Natagawa)
-  - [ ] Agree on localization folder structure (eg markdown, YAML files, etc)
+  - [ ] Agree on localization folder structure (eg markdown, YAML files, etc) Look to Jest for an example of how they handled the sidebar.
   - [ ] Add localization toggle to header
   - [ ] Integrate with Crowdin (crowdin.com/project/react) to download localized content
   - [ ] Generate localized URLs using said content
