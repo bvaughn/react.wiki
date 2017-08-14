@@ -35,6 +35,7 @@ This tracks the remaining work to be done:
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
 - [ ] **Misc**
   - [x] Add page favicon
+  - [ ] Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
   - [ ] Check out [how `react-live` does "scope"](https://github.com/FormidableLabs/react-live#liveprovider-) to see if there's a cleaner way to expose React/ReactDOM/Remarkable to code examples.
   - [ ] Replace JIT date formatting with query-based formatting (eg `date(formatString: "MMMM DD, YYYY")`)
   - [ ] Markdown anchor links (on `<h3>`) are getting clipped so the left-aligned anchor icon isn't visible.
