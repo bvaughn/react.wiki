@@ -35,9 +35,9 @@ This tracks the remaining work to be done:
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
 - [ ] **Misc**
   - [x] Add page favicon
-  - [x] Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
+  - [ ] Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
   - [x] Check out [how `react-live` does "scope"](https://github.com/FormidableLabs/react-live#liveprovider-) to see if there's a cleaner way to expose React/ReactDOM/Remarkable to code examples.
-  - [ ] Replace JIT date formatting with query-based formatting (eg `date(formatString: "MMMM DD, YYYY")`)
+  - [x] Replace JIT date formatting with query-based formatting (eg `date(formatString: "MMMM DD, YYYY")`)
   - [ ] Markdown anchor links (on `<h3>`) are getting clipped so the left-aligned anchor icon isn't visible.
   - [ ] Add error message handling page `/docs/error-decoder.html?invariant=109&args[]=Foo` (see [here](https://facebook.github.io/react/blog/2016/07/11/introducing-reacts-error-code-system.html), blocking on [this issue](https://github.com/gatsbyjs/gatsby/issues/33#issuecomment-317108919))
   - [ ] Properly handle tabbed content on `/docs/installation.html`
