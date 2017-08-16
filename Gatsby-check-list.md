@@ -31,8 +31,9 @@ This tracks the remaining work to be done:
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
   - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
   - [ ] Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
-  - [ ] Support smaller screen sizes. (Joe is working on a mockup for this)
+  - [ ] Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
+  - [ ] Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated.
 - [ ] **Misc**
   - [x] Add page favicon
   - [ ] Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
