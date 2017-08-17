@@ -53,6 +53,7 @@ This tracks the remaining work to be done:
   - [ ] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
   - [ ] Fixed all lint errors in `www` and make sure `yarn lint` checks the website directory.
   - [ ] Make sure `yarn flow` checks the website directory and has no errors.
+  - [ ] Upgrade Gatsby and plugins to the latest versions once [issue #1849](https://github.com/gatsbyjs/gatsby/issues/1849) and [pr #1844](https://github.com/gatsbyjs/gatsby/pull/1844) have been resolved.
 - [ ] **Pre-deploy checklist (before initial launch)**
   - [ ] Basic browser compatibility test
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
