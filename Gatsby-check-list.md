@@ -61,8 +61,8 @@ This tracks the remaining work to be done:
   - [ ] Accessibility audit. (Flarnie will reach out to someone internally about this.)
 - [ ] **Post-deploy checklist (once Jekyll is gone)**
   - [ ] Make sure 404 redirects work
-  - [ ] Clean-up hacky home page content (especially live code examples)
-  - [ ] Clean-up `installation.md` hard-coded HTML+CSS
+  - [ ] Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md`
+  - [ ] Clean up demo examples in `index.md`
   - [ ] Delete all of the old Jekyll-specific code
   - [ ] Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
 
@@ -74,9 +74,6 @@ This tracks the remaining work to be done:
   - [ ] Add localization toggle to header
   - [ ] Integrate with Crowdin (crowdin.com/project/react) to download localized content
   - [ ] Generate localized URLs using said content
-- [ ] **Clean-up**
-  - [ ] Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md`
-  - [ ] Clean up demo examples in `index.md`
 - [ ] **Search**
   - [x] Basic Algolia integration
   - [ ] Support offline; replace Algolia with pre-built Lunr (or js-search) index and custom Gatsby plug-in
