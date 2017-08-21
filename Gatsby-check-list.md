@@ -34,6 +34,7 @@ This tracks the remaining work to be done:
   - [ ] Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
   - [ ] Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated.
+  - [ ] URL generation for eg Contributing and Docs is janky.
 - [ ] **Misc**
   - [ ] Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
   - [ ] Properly handle tabbed content on `/docs/installation.html`
