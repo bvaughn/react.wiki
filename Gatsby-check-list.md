@@ -74,6 +74,9 @@ This tracks the remaining work to be done:
   - [ ] Add localization toggle to header
   - [ ] Integrate with Crowdin (crowdin.com/project/react) to download localized content
   - [ ] Generate localized URLs using said content
+- [ ] **Clean-up**
+  - [ ] Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md`
+  - [ ] Clean up demo examples in `index.md`
 - [ ] **Search**
   - [x] Basic Algolia integration
   - [ ] Support offline; replace Algolia with pre-built Lunr (or js-search) index and custom Gatsby plug-in
