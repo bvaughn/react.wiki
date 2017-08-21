@@ -35,36 +35,37 @@ This tracks the remaining work to be done:
   - [ ] Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas. (Currently leaning toward yes.)
   - [ ] Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated.
 - [ ] **Misc**
-  - [x] Add page favicon
   - [ ] Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
+  - [ ] Properly handle tabbed content on `/docs/installation.html`
+  - [ ] Make sure helmet title and metadata is working correctly
+  - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
+  - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
+  - [ ] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
+  - [ ] Make sure `yarn flow` checks the website directory and has no errors.
+  - [ ] Upgrade Gatsby and plugins to the latest versions once [issue #1849](https://github.com/gatsbyjs/gatsby/issues/1849) and [pr #1844](https://github.com/gatsbyjs/gatsby/pull/1844) have been resolved.
+  - [x] Fixed all lint errors in `www` and make sure `yarn lint` checks the website directory.
+  - [x] Add page favicon
   - [x] Check out [how `react-live` does "scope"](https://github.com/FormidableLabs/react-live#liveprovider-) to see if there's a cleaner way to expose React/ReactDOM/Remarkable to code examples.
   - [x] Replace JIT date formatting with query-based formatting (eg `date(formatString: "MMMM DD, YYYY")`)
   - [x] Markdown anchor links (on `<h3>`) are getting clipped so the left-aligned anchor icon isn't visible.
   - [x] Add error message handling page `/docs/error-decoder.html?invariant=109&args[]=Foo` (blocking on [this issue](https://github.com/gatsbyjs/gatsby/issues/33#issuecomment-317108919))
-  - [ ] Properly handle tabbed content on `/docs/installation.html`
-  - [ ] Make sure helmet title and metadata is working correctly
-  - [ ] Verify that current approach for "next" and "previous" article links works in all cases
+  - [x] Verify that current approach for "next" and "previous" article links works in all cases
   - [x] Display current React version in header and link to releases page.
   - [x] Migrate remaining global styles to css-modules where possible (eg this can't be done for Prism)
   - [x] Add a styled 404 page
-  - [ ] Decide what to do about hard-coded colors in `algolia.css` (assuming Algolia is still around)
-  - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
-  - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`)
-  - [ ] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
-  - [ ] Fixed all lint errors in `www` and make sure `yarn lint` checks the website directory.
-  - [ ] Make sure `yarn flow` checks the website directory and has no errors.
-  - [ ] Upgrade Gatsby and plugins to the latest versions once [issue #1849](https://github.com/gatsbyjs/gatsby/issues/1849) and [pr #1844](https://github.com/gatsbyjs/gatsby/pull/1844) have been resolved.
+  - [x] Decide what to do about hard-coded colors in `algolia.css` (assuming Algolia is still around)
 - [ ] **Pre-deploy checklist (before initial launch)**
   - [ ] Basic browser compatibility test
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
   - [ ] Accessibility audit. (Flarnie will reach out to someone internally about this.)
 - [ ] **Post-deploy checklist (once Jekyll is gone)**
+  - [ ] Delete all of the old Jekyll-specific code
   - [ ] Make sure 404 redirects work
+  - [ ] Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
   - [ ] Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md`
   - [ ] Clean up demo examples in `index.md`
-  - [ ] Delete all of the old Jekyll-specific code
-  - [ ] Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
+  - [ ] Cleanup sidebar nav entry code
 
 # Version 1.1
 
