@@ -41,9 +41,9 @@ This tracks the remaining work to be done:
   - [ ] Make sure helmet title and metadata is working correctly
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
   - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
-  - [ ] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
   - [ ] Make sure `yarn flow` checks the website directory and has no errors.
   - [ ] Upgrade Gatsby and plugins to the latest versions once [issue #1849](https://github.com/gatsbyjs/gatsby/issues/1849) and [pr #1844](https://github.com/gatsbyjs/gatsby/pull/1844) have been resolved.
+  - [x] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
   - [x] Fixed all lint errors in `www` and make sure `yarn lint` checks the website directory.
   - [x] Add page favicon
   - [x] Check out [how `react-live` does "scope"](https://github.com/FormidableLabs/react-live#liveprovider-) to see if there's a cleaner way to expose React/ReactDOM/Remarkable to code examples.
