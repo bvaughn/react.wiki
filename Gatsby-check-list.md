@@ -42,7 +42,7 @@ This tracks the remaining work to be done:
   - [ ] Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
   - [ ] Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
   - [ ] Make sure `yarn flow` checks the website directory and has no errors.
-  - [ ] Upgrade Gatsby to the latest version once [issue #1849](https://github.com/gatsbyjs/gatsby/issues/1849) has been resolved.
+  - [x] Upgrade Gatsby to the latest version once [issue #1849](https://github.com/gatsbyjs/gatsby/issues/1849) has been resolved.
   - [x] Make sure Prettier is formatting everything in `www`. Make sure `gatsby-node` and `gatsby-config` aren't broken by it. (Add custom rules like Dan has done in the past if things like trailing commas break it.)
   - [x] Fixed all lint errors in `www` and make sure `yarn lint` checks the website directory.
   - [x] Add page favicon
