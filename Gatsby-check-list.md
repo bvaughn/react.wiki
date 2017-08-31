@@ -14,13 +14,12 @@ This tracks the remaining work to be done:
 
 Owner | Size | Description
 :---:|:---:|:---
-@bvaughn | S | Fix sidebar links for Community page
-N/A | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
+@bvaughn | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
 N/A | M | Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
 N/A | L | Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
 N/A | M | Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas.
-N/A | M | Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated.
-N/A | S | URL generation for eg Contributing and Docs or Community is janky. (And started failing after [a recent Gatsby upgrade](https://github.com/bvaughn/react/pull/6).) Probably to move to absolute paths.
+N/A | M | Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated. (This is a no-op if we get rid of sticky behavior.)
+@bvaughn | S | URL generation for eg Contributing and Docs or Community is janky. (And started failing after [a recent Gatsby upgrade](https://github.com/bvaughn/react/pull/6).) Probably to move to absolute paths.
 
 #### Misc
 
