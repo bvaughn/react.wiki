@@ -26,7 +26,7 @@ N/A | M | Resizing the sidebar (expanding/collapsing a group) should cause snapp
 Owner | Size | Description
 :---:|:---:|:---
 N/A | S | Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
-N/A | M | Properly handle tabbed content on `/docs/installation.html`
+@flarnie | M | Properly handle tabbed content on `/docs/installation.html`
 N/A | S | Make sure helmet title and metadata is working correctly
 N/A | M | Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
 N/A | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
@@ -39,7 +39,7 @@ Owner | Size | Description
 N/A | M | Basic browser compatibility test
 N/A | S | Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
 N/A | S | Spot-check all current URLs are working in new site as well (including redirects)
-N/A | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
+@flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
 N/A | M | Setup reactjs.org domain
 
 #### Post-deploy checklist (once Jekyll is gone)
