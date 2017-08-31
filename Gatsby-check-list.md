@@ -36,6 +36,7 @@ This tracks the remaining work to be done:
   - [ ] Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated.
   - [ ] URL generation for eg Contributing and Docs or Community is janky. (And started failing after [a recent Gatsby upgrade](https://github.com/bvaughn/react/pull/6).) Probably to move to absolute paths.
 - [ ] **Misc**
+  - [ ] Merge PR to remove ugly 'spellcheck' dotted line from code editor (https://github.com/FormidableLabs/react-live/pull/31/commits/036281440054728a695d400c3448ad664c15b8ae)
   - [ ] Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
   - [ ] Properly handle tabbed content on `/docs/installation.html`
   - [ ] Make sure helmet title and metadata is working correctly
