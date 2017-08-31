@@ -61,6 +61,7 @@ This tracks the remaining work to be done:
   - [ ] Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
   - [ ] Spot-check all current URLs are working in new site as well (including redirects)
   - [ ] Accessibility audit. (Flarnie will reach out to someone internally about this.)
+  - [ ] Setup reactjs domain
 - [ ] **Post-deploy checklist (once Jekyll is gone)**
   - [ ] Delete all of the old Jekyll-specific code
   - [ ] Make sure 404 redirects work
