@@ -26,13 +26,13 @@ N/A | S | URL generation for eg Contributing and Docs or Community is janky. (An
 
 Owner | Size | Description
 :---:|:---:|:---
-N/A | S | Merge PR to remove ugly 'spellcheck' dotted line from code editor (https://github.com/FormidableLabs/react-live/pull/31/commits/036281440054728a695d400c3448ad664c15b8ae)
 N/A | S | Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
 N/A | M | Properly handle tabbed content on `/docs/installation.html`
 N/A | S | Make sure helmet title and metadata is working correctly
 N/A | M | Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
 N/A | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
 N/A | S | Make sure `yarn flow` checks the website directory and has no errors.
+N/A | S | Remove ugly 'spellcheck' dotted line from code editor once [FormidableLabs/react-live/pull/31](https://github.com/FormidableLabs/react-live/pull/31) is released
 
 #### Pre-deploy checklist (before initial launch)
 
