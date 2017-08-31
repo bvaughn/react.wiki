@@ -14,7 +14,7 @@ This tracks the remaining work to be done:
 
 Owner | Size | Description
 :---:|:---:|:---
-N/A | S | Fix sidebar links for Community page
+@bvaughn | S | Fix sidebar links for Community page
 N/A | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
 N/A | M | Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
 N/A | L | Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
