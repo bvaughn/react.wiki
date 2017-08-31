@@ -29,6 +29,7 @@ This tracks the remaining work to be done:
   - [x] Fixed home page styles/layout
 - [ ] **Sidebar component** (Flarnie owns this)
   - [x] Tutorial page scroll-to-anchor is a bit hacky, especially for first link (jump-to-top)
+  - [ ] Fix sidebar links for Community page
   - [ ] Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
   - [ ] Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
   - [ ] Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
