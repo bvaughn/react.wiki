@@ -37,7 +37,8 @@ N/A | S | Make sure `yarn flow` checks the website directory and has no errors.
 Owner | Size | Description
 :---:|:---:|:---
 N/A | M | Basic browser compatibility test
-N/A | S | Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
+@bvaughn | S | Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
+N/A | S | Get Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
 N/A | S | Spot-check all current URLs are working in new site as well (including redirects)
 @flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
 N/A | M | Setup reactjs.org domain
