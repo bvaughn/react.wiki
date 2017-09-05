@@ -27,10 +27,10 @@ Owner | Size | Description
 :---:|:---:|:---
 N/A | S | Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
 @flarnie | M | Properly handle tabbed content on `/docs/installation.html`
+@flarnie | S | Change copy to remove reference to "non-JSX" view of interactive code samples.
 N/A | S | Make sure helmet title and metadata is working correctly
 N/A | M | Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
 N/A | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
-N/A | M | Flow type all components instead of using 'PropTypes'.
 N/A | S | Make sure `yarn flow` checks the website directory and has no errors.
 
 #### Pre-deploy checklist (before initial launch)
@@ -67,6 +67,9 @@ N/A | M | Cleanup sidebar nav entry code
   - [x] Basic Algolia integration
   - [ ] Support offline; replace Algolia with pre-built Lunr (or js-search) index and custom Gatsby plug-in
   - [ ] Filter search based on current locale
+- [ ] **Misc**
+  - [ ] Flow type all components instead of using 'PropTypes'.
+  - [ ] Add back support for a 'non-JSX' view of interactive code samples.
 
 ## Notes from localization discussion with Eric Nakagawa
 
