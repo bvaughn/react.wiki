@@ -28,9 +28,9 @@ Owner | Size | Description
 N/A | S | Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
 @flarnie | M | Properly handle tabbed content on `/docs/installation.html`
 @flarnie | S | Change copy to remove reference to "non-JSX" view of interactive code samples.
-N/A | S | Make sure helmet title and metadata is working correctly
-N/A | M | Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
-N/A | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
+@bvaughn | S | Make sure helmet title and metadata is working correctly
+@bvaughn | M | Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
+@bvaughn | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
 N/A | S | Make sure `yarn flow` checks the website directory and has no errors.
 
 #### Pre-deploy checklist (before initial launch)
@@ -42,7 +42,7 @@ N/A | M | Basic browser compatibility test
 N/A | S | Get Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
 N/A | S | Spot-check all current URLs are working in new site as well (including redirects)
 @flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
-N/A | M | Setup reactjs.org domain
+N/A | M | Setup reactjs.org domain; Sophie has control of this. We'll need to setup DNS to forward to Netlify and then change the `gh-pages` branch to redirect to reactjs.org once DNS has propagated.
 
 #### Post-deploy checklist (once Jekyll is gone)
 
@@ -54,6 +54,7 @@ N/A | M | Restructure directories to be easier to browse in GitHub (coordinate w
 N/A | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md`
 N/A | M | Clean up demo examples in `index.md`
 N/A | M | Cleanup sidebar nav entry code
+N/A | M | Add Flow type annotations
 
 # Version 1.1
 
