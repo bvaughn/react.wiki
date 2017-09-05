@@ -14,12 +14,12 @@ This tracks the remaining work to be done:
 
 Owner | Size | Description
 :---:|:---:|:---
-@bvaughn | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
-N/A | M | Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
-N/A | L | Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
-N/A | M | Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas.
-N/A | M | Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated. (This is a no-op if we get rid of sticky behavior.)
-@bvaughn | S | URL generation for eg Contributing and Docs or Community is janky. (And started failing after [a recent Gatsby upgrade](https://github.com/bvaughn/react/pull/6).) Probably to move to absolute paths.
+@flarnie | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
+@flarnie | M | Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
+@flarnie | L | Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
+@flarnie | M | Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas.
+@flarnie | M | Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated. (This is a no-op if we get rid of sticky behavior.)
+@flarnie | S | URL generation for eg Contributing and Docs or Community is janky. (And started failing after [a recent Gatsby upgrade](https://github.com/bvaughn/react/pull/6).) Probably to move to absolute paths.
 
 #### Misc
 
@@ -30,6 +30,7 @@ N/A | S | Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
 N/A | S | Make sure helmet title and metadata is working correctly
 N/A | M | Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
 N/A | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
+N/A | M | Flow type all components instead of using 'PropTypes'.
 N/A | S | Make sure `yarn flow` checks the website directory and has no errors.
 
 #### Pre-deploy checklist (before initial launch)
