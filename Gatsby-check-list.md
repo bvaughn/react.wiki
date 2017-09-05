@@ -26,7 +26,6 @@ Owner | Size | Description
 Owner | Size | Description
 :---:|:---:|:---
 N/A | S | Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
-@flarnie | M | Properly handle tabbed content on `/docs/installation.html`
 @flarnie | S | Change copy to remove reference to "non-JSX" view of interactive code samples.
 @bvaughn | S | Make sure helmet title and metadata is working correctly
 @bvaughn | M | Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
@@ -51,7 +50,7 @@ Owner | Size | Description
 N/A | S | Delete all of the old Jekyll-specific code
 N/A | S | Make sure 404 redirects work
 N/A | M | Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
-N/A | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md`
+N/A | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md` (eg tabs)
 N/A | M | Clean up demo examples in `index.md`
 N/A | M | Cleanup sidebar nav entry code
 N/A | M | Add Flow type annotations
