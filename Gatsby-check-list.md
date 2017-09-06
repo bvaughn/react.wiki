@@ -28,7 +28,6 @@ Owner | Size | Description
 N/A | S | Implement `blockquote` styles for "notes" (eg Using Prop-Types page)
 @flarnie | S | Change copy to remove reference to "non-JSX" view of interactive code samples.
 @bvaughn | S | Make sure helmet title and metadata is working correctly
-@bvaughn | M | Figure out why home page loads so much slower than other pages. (Is it react-live? The `ReactDOM` rendering in `componentDidMount`? Something else?)
 @bvaughn | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar)
 N/A | S | Make sure `yarn flow` checks the website directory and has no errors.
 
