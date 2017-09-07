@@ -39,12 +39,12 @@ N/A | M | Basic browser compatibility test
 N/A | S | Get Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
 N/A | S | Spot-check all current URLs are working in new site as well (including redirects)
 @flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
-N/A | M | Setup reactjs.org domain; Sophie has control of this. We'll need to setup DNS to forward to Netlify and then change the `gh-pages` branch to redirect to reactjs.org once DNS has propagated.
 
 #### Post-deploy checklist (once Jekyll is gone)
 
 Owner | Size | Description
 :---:|:---:|:---
+N/A | M | Setup reactjs.org domain; Sophie has control of this. We'll need to setup DNS to forward to Netlify and then change the `gh-pages` branch to redirect to reactjs.org once DNS has propagated.
 N/A | S | Delete all of the old Jekyll-specific code
 N/A | S | Make sure 404 redirects work
 N/A | M | Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
