@@ -19,7 +19,6 @@ Owner | Size | Description
 @joecritch | L | Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
 @joecritch | M | Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas.
 @joecritch | M | Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated. (This is a no-op if we get rid of sticky behavior.)
-@joecritch | S | URL generation for eg Contributing and Docs or Community is janky. (And started failing after [a recent Gatsby upgrade](https://github.com/bvaughn/react/pull/6).) Probably to move to absolute paths.
 
 #### Misc
 
