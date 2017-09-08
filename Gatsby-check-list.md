@@ -34,10 +34,10 @@ Owner | Size | Description
 Owner | Size | Description
 :---:|:---:|:---
 N/A | M | Basic browser compatibility test
-@bvaughn | S | Setup CI hooks for Netlify to build Gatsby site for PRs (look at Yarn or Gatsby integration)
 N/A | S | Get Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
 N/A | S | Spot-check all current URLs are working in new site as well (including redirects)
 @flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
+@bvaughn | S | Update Netlify to build from the `master` branch
 
 #### Post-deploy checklist (once Jekyll is gone)
 
@@ -51,6 +51,7 @@ N/A | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md` (eg t
 N/A | M | Clean up demo examples in `index.md`
 N/A | M | Cleanup sidebar nav entry code
 N/A | M | Add Flow type annotations
+@bvaughn | S | Make sure Netlify preview links are added as comments on PRs
 
 # Version 1.1
 
