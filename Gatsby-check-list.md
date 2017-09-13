@@ -49,7 +49,7 @@ N/A | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md` (eg t
 N/A | M | Clean up demo examples in `index.md`
 N/A | M | Cleanup sidebar nav entry code
 N/A | M | Add Flow type annotations
-@bvaughn | S | Make sure Netlify preview links are added as comments on PRs
+@bvaughn | S | Make sure Netlify preview links are added as comments on PRs (currently waiting on Netlify support to resolve a `public_repo` key problem)
 
 # Version 1.1
 
