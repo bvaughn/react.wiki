@@ -24,8 +24,6 @@ Owner | Size | Description
 
 Owner | Size | Description
 :---:|:---:|:---
-@flarnie | S | ~Change copy to remove reference to "non-JSX" view of interactive code samples.~
-@flarnie | S | Make sure helmet title and metadata is working correctly
 @bvaughn | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar). See [this Gatsby issue](https://github.com/gatsbyjs/gatsby/issues/2048) for ongoing blockers.
 @flarnie | S | Make sure `yarn flow` checks the website directory and has no errors. (**edit** by @bvaughn: This was marked as done but `yarn flow` results in 65 errors due to files in `www/.cache/json/blog-*.json` so I'm marking it back as open.)
 
