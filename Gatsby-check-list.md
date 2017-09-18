@@ -24,8 +24,7 @@ Owner | Size | Description
 
 Owner | Size | Description
 :---:|:---:|:---
-@bvaughn | M | Some blog pages missing image resources (eg `/blog/2017/05/18/whats-new-in-create-react-app.html`, `../docs/imgs`, external links on "Community" sidebar). See [this Gatsby issue](https://github.com/gatsbyjs/gatsby/issues/2048) for ongoing blockers.
-@flarnie | S | Make sure `yarn flow` checks the website directory and has no errors. (**edit** by @bvaughn: This was marked as done but `yarn flow` results in 65 errors due to files in `www/.cache/json/blog-*.json` so I'm marking it back as open.)
+@bvaughn | M | Some of our blog pages (eg `docs/_posts/2013-06-12-community-roundup.md`) use a syntax that Gatsby doesn't support well. The images either don't get rendered, or are surrounded by an `<a>` tag that links to undefined. Have reached out to Kyle about this but haven't dug into the source code yet as it's likely a couple of plug-ins deep.
 
 #### Pre-deploy checklist (before initial launch)
 
