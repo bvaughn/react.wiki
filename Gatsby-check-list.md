@@ -31,9 +31,9 @@ Owner | Size | Description
 
 Owner | Size | Description
 :---:|:---:|:---
-N/A | M | Basic browser compatibility test
-N/A | S | Get Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
-N/A | S | Spot-check all current URLs are working in new site as well (including redirects)
+- | M | Basic browser compatibility test
+- | S | Get Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
+- | S | Spot-check all current URLs are working in new site as well (including redirects)
 @flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
 @bvaughn | S | Update Netlify to build from the `master` branch
 
@@ -41,14 +41,14 @@ N/A | S | Spot-check all current URLs are working in new site as well (including
 
 Owner | Size | Description
 :---:|:---:|:---
-N/A | M | Setup reactjs.org domain; Sophie has control of this. We'll need to setup DNS to forward to Netlify and then change the `gh-pages` branch to redirect to reactjs.org once DNS has propagated.
-N/A | S | Delete all of the old Jekyll-specific code
-N/A | S | Make sure 404 redirects work
-N/A | M | Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
-N/A | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md` (eg tabs)
-N/A | M | Clean up demo examples in `index.md`
-N/A | M | Cleanup sidebar nav entry code
-N/A | M | Add Flow type annotations
+- | M | Setup reactjs.org domain; Sophie has control of this. We'll need to setup DNS to forward to Netlify and then change the `gh-pages` branch to redirect to reactjs.org once DNS has propagated.
+- | S | Delete all of the old Jekyll-specific code
+- | S | Make sure 404 redirects work
+- | M | Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
+- | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md` (eg tabs)
+- | M | Clean up demo examples in `index.md`
+- | M | Cleanup sidebar nav entry code
+- | M | Add Flow type annotations
 
 # Version 1.1
 
