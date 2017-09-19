@@ -22,7 +22,6 @@ Owner | Size | Description
 Owner | Size | Description
 :---:|:---:|:---
 @bvaughn | M | Some of our blog pages (eg `docs/_posts/2013-06-12-community-roundup.md`) use a syntax that Gatsby doesn't support well. The images either don't get rendered, or are surrounded by an `<a>` tag that links to undefined. Have reached out to Kyle about this but haven't dug into the source code yet as it's likely a couple of plug-ins deep.
-— | M | We need to show the search input field on mobile, when you click the search icon
 
 #### Pre-deploy checklist (before initial launch)
 
