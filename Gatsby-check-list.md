@@ -16,7 +16,6 @@ Owner | Size | Description
 :---:|:---:|:---
 — | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
 — | M | Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
-@bvaughn | S | Replace react-motion with CSS transition; it's too slow on mobile devices
 
 #### Misc
 
