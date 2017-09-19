@@ -16,7 +16,7 @@ Owner | Size | Description
 :---:|:---:|:---
 — | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
 — | M | Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
-— | M | Fix nav title on pages like https://reactjs.netlify.com/tutorial/tutorial (it's empty). This is because location is missing during the build step, and we rely on it to page-match. We need to use a slug approach instead.
+@bvaughn | M | Fix nav title on pages like https://reactjs.netlify.com/tutorial/tutorial (it's empty). This is because location is missing during the build step, and we rely on it to page-match. We need to use a slug approach instead.
 
 #### Misc
 
