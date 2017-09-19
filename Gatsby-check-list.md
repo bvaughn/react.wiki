@@ -26,7 +26,6 @@ Owner | Size | Description
 :---:|:---:|:---
 @bvaughn | M | Some of our blog pages (eg `docs/_posts/2013-06-12-community-roundup.md`) use a syntax that Gatsby doesn't support well. The images either don't get rendered, or are surrounded by an `<a>` tag that links to undefined. Have reached out to Kyle about this but haven't dug into the source code yet as it's likely a couple of plug-ins deep.
   | M | We need to show the search input field on mobile, when you click the search icon
-  | M | Have natural capitalisation on the prev/next links. e.g. Currently shows "Introducing Jsx", rather than "Introducing JSX"
 
 #### Pre-deploy checklist (before initial launch)
 
@@ -66,6 +65,7 @@ N/A | M | Add Flow type annotations
 - [ ] **Misc**
   - [ ] Flow type all components instead of using 'PropTypes'.
   - [ ] Add back support for a 'non-JSX' view of interactive code samples.
+  - [ ] Natural capitalization on the prev/next links. e.g. "Introducing JSX" rather than "Introducing Jsx"
 
 ## Notes from localization discussion with Eric Nakagawa
 
