@@ -16,9 +16,9 @@ Owner | Size | Description
 :---:|:---:|:---
 all | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
 all | M | Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
-all | L | Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)
-all | M | Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas.
-all | M | Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated. (This is a no-op if we get rid of sticky behavior.)
+all | L | ~~Support smaller screen sizes. Joe has created a mockup for this [here](https://cl.ly/1z3t103j0q0C)~~
+all | M | ~~Decide if we want to keep sticky behavior (with modifications) or ditch it in favor of independently scrolling left/right content areas.~~
+all | M | ~~Resizing the sidebar (expanding/collapsing a group) should cause snapping logic to be re-evaluated. (This is a no-op if we get rid of sticky behavior.)~~ _we removed the sticky behavior_
 
 #### Misc
 
