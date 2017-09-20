@@ -14,9 +14,9 @@ This tracks the remaining work to be done:
 
 Owner | Size | Description
 :---:|:---:|:---
-Brian | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
-Brian | M | Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
-Brian | S | Tutorial: Clicking an anchor tag should auto-close mobile nav
+— | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
+— | M | Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
+— | S | Tutorial: Clicking an anchor tag should auto-close mobile nav
 
 #### Misc
 
