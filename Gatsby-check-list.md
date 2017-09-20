@@ -16,7 +16,8 @@ Owner | Size | Description
 :---:|:---:|:---
 — | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
 — | M | Active link should update as you scroll (to stay in sync with anchor) on the Tutorial page.
-— | S | Verify that mobile nav works on prod site for Android and iOS
+— | S | Toggle/collapse sections (eg Docs page) should be always expanded on mobile
+— | S | Clicking an anchor tag in Tutorial should close mobile nav
 
 #### Misc
 
