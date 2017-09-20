@@ -14,15 +14,15 @@ This tracks the remaining work to be done:
 
 Owner | Size | Description
 :---:|:---:|:---
-— | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
-— | M | Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
-— | S | Tutorial: Clicking an anchor tag should auto-close mobile nav
+Brian | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
+Brian | M | Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
+Brian | S | Tutorial: Clicking an anchor tag should auto-close mobile nav
 
 #### Misc
 
 Owner | Size | Description
 :---:|:---:|:---
-@bvaughn | M | Some of our blog pages (eg `docs/_posts/2013-06-12-community-roundup.md`) use a syntax that Gatsby doesn't support well. The images either don't get rendered, or are surrounded by an `<a>` tag that links to undefined. Have reached out to Kyle about this but haven't dug into the source code yet as it's likely a couple of plug-ins deep.
+Brian / Kyle | M | Some of our blog pages (eg `docs/_posts/2013-06-12-community-roundup.md`) use a syntax that Gatsby doesn't support well. The images either don't get rendered, or are surrounded by an `<a>` tag that links to undefined. Have reached out to Kyle about this but haven't dug into the source code yet as it's likely a couple of plug-ins deep.
 
 #### Pre-deploy checklist (before initial launch)
 
@@ -31,8 +31,8 @@ Owner | Size | Description
 — | M | Basic browser compatibility test
 — | S | Get Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
 — | S | Spot-check all current URLs are working in new site as well (including redirects)
-@flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
-@bvaughn | S | Update Netlify to build from the `master` branch
+Flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
+Brian | S | Update Netlify to build from the `master` branch
 
 #### Post-deploy checklist (once Jekyll is gone)
 
