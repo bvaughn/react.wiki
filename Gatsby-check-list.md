@@ -24,8 +24,8 @@ Owner | Size | Description
 Owner | Size | Description
 :---:|:---:|:---
 Brian / Kyle | M | Some of our blog pages (eg `docs/_posts/2013-06-12-community-roundup.md`) use a syntax that Gatsby doesn't support well. The images either don't get rendered, or are surrounded by an `<a>` tag that links to undefined. Have reached out to Kyle about this but haven't dug into the source code yet as it's likely a couple of plug-ins deep.
-— | — | "All Posts" page in Blog is broken (http://localhost:8000/blog/all.html)
-— | — | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
+— | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
+— | S | Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
 
 #### Pre-deploy checklist (before initial launch)
 
