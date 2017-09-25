@@ -25,6 +25,7 @@ Owner | Size | Description
 :---:|:---:|:---
 @flarnie | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
 — | S | 'Prev' and 'Next' links in footer on docs pages are 404ing (@flarnie saw this on a branch, need to confirm not fixed on master)
+— | S | Make sure redirects work properly (see [this comment](https://github.com/facebook/react/blob/gatsby/www/src/utils/isItemActive.js#L21))
 
 #### Pre-deploy checklist (before initial launch)
 
