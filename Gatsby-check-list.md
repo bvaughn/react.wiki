@@ -25,7 +25,6 @@ Owner | Size | Description
 :---:|:---:|:---
 — | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
 — | S | 'Prev' and 'Next' links in footer on docs pages are 404ing (@flarnie saw this on a branch, need to confirm not fixed on master)
-— | S | Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
 
 #### Pre-deploy checklist (before initial launch)
 
@@ -66,6 +65,7 @@ Owner | Size | Description
   - [ ] Flow type all components instead of using 'PropTypes'.
   - [ ] Add back support for a 'non-JSX' view of interactive code samples.
   - [ ] Natural capitalization on the prev/next links. e.g. "Introducing JSX" rather than "Introducing Jsx"
+- [ ] Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
 
 ## Notes from localization discussion with Eric Nakagawa
 
