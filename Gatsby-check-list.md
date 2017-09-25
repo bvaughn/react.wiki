@@ -25,7 +25,7 @@ Owner | Size | Description
 :---:|:---:|:---
 Brian / Kyle | M | Some of our PNG images are broken (see [gatsbyjs/gatsby/pull/2205](https://github.com/gatsbyjs/gatsby/pull/2205))
 — | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
-— | M | Fix odd markdown/code block formatting in blog post(s) - example at http://localhost:8000/blog/2017/09/08/dom-attributes-in-react-16.html (@flarnie saw this on a branch, need to confirm not fixes on master)
+— | M | ~~Fix odd markdown/code block formatting in blog post(s) - example at http://localhost:8000/blog/2017/09/08/dom-attributes-in-react-16.html~~ Fixed in https://github.com/facebook/react/pull/10816
 — | S | 'Prev' and 'Next' links in footer on docs pages are 404ing (@flarnie saw this on a branch, need to confirm not fixed on master)
 — | S | Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
 
