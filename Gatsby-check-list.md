@@ -13,7 +13,7 @@ This tracks the remaining work to be done:
 Owner | Size | Description
 :---:|:---:|:---
 @flarnie | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
-— | S | [This comment](https://github.com/facebook/react/pull/10824#issuecomment-332230293) says dates are off by 1 month
+Brian | S | [This comment](https://github.com/facebook/react/pull/10824#issuecomment-332230293) says dates are off by 1 month
 
 #### Pre-deploy checklist (before initial launch)
 
