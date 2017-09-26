@@ -20,7 +20,6 @@ Owner | Size | Description
 Owner | Size | Description
 :---:|:---:|:---
 — | M | Basic browser compatibility test
-— | S | Get Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
 — | S | Spot-check all current URLs are working in new site as well (including redirects)
 Flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
 Brian | S | Update Netlify to build from the `master` branch
@@ -59,6 +58,7 @@ Owner | Size | Description
   - [ ] Clean up `layoutHasSidebar` conditional in layout/template
 - [ ] Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
 - [ ] Support different versions of React docs (maybe via a header dropdown). We could potentially use Netlify snapshots for this.
+- [ ] Consider adding Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
 
 ## Notes from localization discussion with Eric Nakagawa
 
