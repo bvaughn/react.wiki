@@ -49,16 +49,16 @@ Owner | Size | Description
   - [x] Basic Algolia integration
   - [ ] Support offline; replace Algolia with pre-built Lunr (or js-search) index and custom Gatsby plug-in
   - [ ] Filter search based on current locale
+- [ ] **Sidebar**
+  - [ ] Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
+  - [ ] Clean up `layoutHasSidebar` conditional in layout/template
 - [ ] **Misc**
   - [ ] Flow type all components instead of using 'PropTypes'.
   - [ ] Add back support for a 'non-JSX' view of interactive code samples.
   - [ ] Natural capitalization on the prev/next links. e.g. "Introducing JSX" rather than "Introducing Jsx"
-- [ ] **Sidebar**
-  - [ ] Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
-  - [ ] Clean up `layoutHasSidebar` conditional in layout/template
-- [ ] Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
-- [ ] Support different versions of React docs (maybe via a header dropdown). We could potentially use Netlify snapshots for this.
-- [ ] Consider adding Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
+  - [ ] Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
+  - [ ] Support different versions of React docs (maybe via a header dropdown). We could potentially use Netlify snapshots for this.
+  - [ ] Consider adding Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
 
 ## Notes from localization discussion with Eric Nakagawa
 
