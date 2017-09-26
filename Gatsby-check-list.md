@@ -13,6 +13,7 @@ This tracks the remaining work to be done:
 Owner | Size | Description
 :---:|:---:|:---
 Brian | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
+Flarnie | S | Add 'acknowledgements' page and fix link in footer (https://facebook.github.io/react/acknowledgements.html)
 
 #### Pre-deploy checklist (before initial launch)
 
