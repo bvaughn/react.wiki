@@ -12,7 +12,7 @@ This tracks the remaining work to be done:
 
 Owner | Size | Description
 :---:|:---:|:---
-@flarnie | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
+Brian | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
 
 #### Pre-deploy checklist (before initial launch)
 
