@@ -10,16 +10,6 @@ $ open http://localhost:8000
 # Version 1.0
 This tracks the remaining work to be done:
 
-#### Sidebar Component
-
-Owner | Size | Description
-:---:|:---:|:---
-— | L | Support multiple modes better (eg blog post mode, tutorial anchor-tag mode, docs slugify mode). Maybe we should inject things rather than having a bunch of conditionals to account for the different sections.
-— | M | Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
-— | S | Clean up `layoutHasSidebar` conditional in layout/template
-
-#### Misc
-
 Owner | Size | Description
 :---:|:---:|:---
 @flarnie | S | IE11 renders this redbox https://cl.ly/0l410E1N0I1N
@@ -66,6 +56,9 @@ Owner | Size | Description
   - [ ] Flow type all components instead of using 'PropTypes'.
   - [ ] Add back support for a 'non-JSX' view of interactive code samples.
   - [ ] Natural capitalization on the prev/next links. e.g. "Introducing JSX" rather than "Introducing Jsx"
+- [ ] **Sidebar**
+  - [ ] Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
+  - [ ] Clean up `layoutHasSidebar` conditional in layout/template
 - [ ] Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
 - [ ] Support different versions of React docs (maybe via a header dropdown). We could potentially use Netlify snapshots for this.
 
