@@ -68,6 +68,7 @@ Owner | Size | Description
   - [ ] Add back support for a 'non-JSX' view of interactive code samples.
   - [ ] Natural capitalization on the prev/next links. e.g. "Introducing JSX" rather than "Introducing Jsx"
 - [ ] Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
+- [ ] Support different versions of React docs (maybe via a header dropdown). We could potentially use Netlify snapshots for this.
 
 ## Notes from localization discussion with Eric Nakagawa
 
