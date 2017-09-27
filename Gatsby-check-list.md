@@ -25,7 +25,6 @@ Owner | Size | Description
 :---:|:---:|:---
 — | M | Setup reactjs.org domain; Sophie has control of this. We'll need to setup DNS to forward to Netlify and then change the `gh-pages` branch to redirect to reactjs.org once DNS has propagated.
 — | S | Delete all of the old Jekyll-specific code
-— | S | Make sure 404 redirects work
 — | M | Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
 — | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md` (eg tabs)
 — | M | Clean up demo examples in `index.md`
