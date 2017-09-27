@@ -28,7 +28,6 @@ Owner | Size | Description
 — | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md` (eg tabs)
 — | M | Clean up demo examples in `index.md`
 — | M | Cleanup sidebar nav code (eg reconsider/refactor our YML files)
-— | M | Add Flow type annotations
 
 # Version 1.1
 
@@ -52,7 +51,6 @@ Owner | Size | Description
   - [ ] Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
   - [ ] Support different versions of React docs (maybe via a header dropdown). We could potentially use Netlify snapshots for this.
   - [ ] Consider adding Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
-  - [ ] Safari only: Tabbing on interactive code examples on home page is not correct - could be fixed.
   - [ ] Footer links that are not internal leave the user scrolled to a random place after clicking.
 
 ## Notes from localization discussion with Eric Nakagawa
