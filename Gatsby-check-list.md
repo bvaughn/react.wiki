@@ -14,8 +14,7 @@ This tracks the remaining work to be done:
 
 Owner | Size | Description
 :---:|:---:|:---
-— | S | Spot-check all current URLs are working in new site as well (including redirects)
-— | S | Follow-up with Paul to ensure that *.netlify.com and reactjs.org are added to the Typekit domains whitelist for "vqa1hcx"
+Paul | S | Ensure that *.netlify.com and reactjs.org are added to the Typekit domains whitelist for "vqa1hcx"
 Flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
 Brian | S | Update Netlify to build from the `master` branch
 
