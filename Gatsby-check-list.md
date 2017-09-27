@@ -22,7 +22,7 @@ Brian | S | Update Netlify to build from the `master` branch
 
 Owner | Size | Description
 :---:|:---:|:---
-Brian | M | Fix videos so that they no longer have 'padding-bottom: nan%'
+Brian | M | ~Fix videos so that they no longer have 'padding-bottom: nan%'~
 Flarnie | M | a11y fixes - see https://github.com/bvaughn/react/wiki/Gatsby-A11y-Fixes
 — | M | Setup reactjs.org domain; Sophie has control of this. We'll need to setup DNS to forward to Netlify and then change the `gh-pages` branch to redirect to reactjs.org once DNS has propagated.
 — | S | Delete all of the old Jekyll-specific code
