@@ -28,7 +28,7 @@ Owner | Size | Description
 — | M | Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
 — | L | Remove hard-coded HTML/CSS/JS from `index.md`, `installation.md` (eg tabs)
 — | M | Clean up demo examples in `index.md`
-— | M | Cleanup sidebar nav entry code
+— | M | Cleanup sidebar nav code (eg reconsider/refactor our YML files)
 — | M | Add Flow type annotations
 
 # Version 1.1
