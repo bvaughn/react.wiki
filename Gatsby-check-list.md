@@ -45,13 +45,13 @@ Owner | Size | Description
   - [ ] Tutorial: Active link should update as you scroll (to stay in sync with anchor) on Desktop layout
   - [ ] Clean up `layoutHasSidebar` conditional in layout/template
 - [ ] **Misc**
-  - [ ] Flow type all components instead of using 'PropTypes'.
+  - [ ] [#10897](https://github.com/facebook/react/issues/10897): Flow type all components instead of using 'PropTypes'.
   - [ ] Add back support for a 'non-JSX' view of interactive code samples.
   - [ ] Natural capitalization on the prev/next links. e.g. "Introducing JSX" rather than "Introducing Jsx"
   - [ ] Consider adding [`gatsby-plugin-nprogress`](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-nprogress) based on Kyle's suggestion
   - [ ] Support different versions of React docs (maybe via a header dropdown). We could potentially use Netlify snapshots for this.
   - [ ] Consider adding Netlify and reactjs.org domains into TypeKit whitelist and re-add TypeKit
-  - [ ] Footer links that are not internal leave the user scrolled to a random place after clicking.
+  - [ ] [#10898](https://github.com/facebook/react/issues/10898): Footer links that are not internal leave the user scrolled to a random place after clicking.
 
 ## Notes from localization discussion with Eric Nakagawa
 
