@@ -4,8 +4,8 @@
 
 Owner | Size | Description
 :---:|:---:|:---
-— | S | ~Ensure that "#algolia-doc-search" has ARIA child-role "textbox"~ **Edit:** This seems like a non-issue, see https://github.com/dequelabs/axe-core/issues/549
-— | ? | Ensure that "#algolia-doc-search" has 'aria-labelledby' that references something which doesn't exist.
+Flarnie | S | ~Ensure that "#algolia-doc-search" has ARIA child-role "textbox"~ **Edit:** This seems like a non-issue, see https://github.com/dequelabs/axe-core/issues/549
+Flarnie | ? | Ensure that "#algolia-doc-search" has 'aria-labelledby' that references something which doesn't exist.
 — | ? | On any page with code samples - some of the colors don't provide enough contrast.
 
 #### Home Page
@@ -18,7 +18,7 @@ Owner | Size | Description
 
 Owner | Size | Description
 :---:|:---:|:---
-— | S | On "Docs > Installation" tab buttons need more contrast between font color and background.
+Flarnie | S | On "Docs > Installation" tab buttons need more contrast between font color and background.
 
 #### Community Page
 
