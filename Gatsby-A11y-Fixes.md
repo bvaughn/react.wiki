@@ -4,7 +4,7 @@
 
 Owner | Size | Description
 :---:|:---:|:---
-— | S | Ensure that "#algolia-doc-search" has ARIA child-role "textbox"
+— | S | ~Ensure that "#algolia-doc-search" has ARIA child-role "textbox"~ **Edit:** This seems like a non-issue, see https://github.com/dequelabs/axe-core/issues/549
 — | ? | Ensure that "#algolia-doc-search" has 'aria-labelledby' that references something which doesn't exist.
 — | ? | On any page with code samples - some of the colors don't provide enough contrast.
 
