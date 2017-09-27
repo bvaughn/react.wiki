@@ -15,13 +15,15 @@ This tracks the remaining work to be done:
 Owner | Size | Description
 :---:|:---:|:---
 Paul | S | Ensure that *.netlify.com and reactjs.org are added to the Typekit domains whitelist for "vqa1hcx"
-Flarnie | S | Accessibility audit. (Flarnie will reach out to someone internally about this.)
+Flarnie | S | Accessibility audit.
 Brian | S | Update Netlify to build from the `master` branch
 
 #### Post-deploy checklist (once Jekyll is gone)
 
 Owner | Size | Description
 :---:|:---:|:---
+Brian | M | Fix videos so that they no longer have 'padding-bottom: nan%'
+- | L | [a11y fixes]()
 — | M | Setup reactjs.org domain; Sophie has control of this. We'll need to setup DNS to forward to Netlify and then change the `gh-pages` branch to redirect to reactjs.org once DNS has propagated.
 — | S | Delete all of the old Jekyll-specific code
 — | M | Restructure directories to be easier to browse in GitHub (coordinate with Erik Natagawa)
