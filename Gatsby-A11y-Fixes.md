@@ -12,7 +12,7 @@ Flarnie | ? | Ensure that "#algolia-doc-search" has 'aria-labelledby' that refer
 
 Owner | Size | Description
 :---:|:---:|:---
-— | S | Need more contrast between font color and background in 'Result' header on examples.
+— | S | ~Need more contrast between font color and background in 'Result' header on examples.~ **Edit:** made separate issue for this - https://github.com/facebook/react/issues/10929
 
 #### Docs Page
 
