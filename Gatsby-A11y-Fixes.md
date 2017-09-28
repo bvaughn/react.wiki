@@ -26,7 +26,7 @@ Flarnie | S | On "Docs > Installation" tab buttons need more contrast between fo
 
 Owner | Size | Description
 :---:|:---:|:---
-— | M | On "Community > Where to get support" the "twitter-timeline" link renders with no text content. Needs some text content.
+— | M | ~On "Community > Where to get support" the "twitter-timeline" link renders with no text content. Needs some text content.~ **Edit:** This is only a problem because the twitter timeline widget is not appearing.
 — | S | On "Community > Conferences" there somewhere is a link that says "React.js Conf 2015 Keynote - Introducing React Native" with low contrast.
 — | S | On "Community > Conferences" there is an iframe that needs a title.
 — | S | On "Community > Videos" all video title links need more color contrast.
