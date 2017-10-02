@@ -29,7 +29,7 @@ Owner | Size | Description
 — | M | ~On "Community > Where to get support" the "twitter-timeline" link renders with no text content. Needs some text content.~ **Edit:** This is only a problem because the twitter timeline widget is not appearing.
 — | S | ~On "Community > Conferences" there somewhere is a link that says "React.js Conf 2015 Keynote - Introducing React Native" with low contrast.~ This was removed or fixed
 Flarnie | S | On "Community > Conferences" there is an iframe that needs a title.
-— | S | On "Community > Videos" all video title links need more color contrast.
-Flarnie | S | On "Community > Videos" all video iframes need a title attribute.
-— | S | On "Community > Videos" image under "Going big with React" needs alt text.
-— | M | On "Community > Videos" there are three links with no text - hard to see where 2/3 are.
+— | S | ~On "Community > Videos" all video title links need more color contrast.~ (not an issue after we added titles to iframes)
+Flarnie | S | ~On "Community > Videos" all video iframes need a title attribute.~
+Flarnie | S | ~On "Community > Videos" image under "Going big with React" needs alt text.~
+Flarnie | M | ~On "Community > Videos" there are three links with no text - hard to see where 2/3 are.~
